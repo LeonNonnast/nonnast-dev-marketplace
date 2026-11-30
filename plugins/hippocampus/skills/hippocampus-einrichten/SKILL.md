@@ -15,6 +15,7 @@ Hippocampus ist ein persönliches Langzeitgedächtnis für KI-Assistenten. Alle 
 ## 1. Verbindung prüfen
 
 - `list_domains` aufrufen. Klappt das, ist das Suchen verbunden. Ist auch `remember` da, ist das Merken verbunden. Dann weiter mit Schritt 3.
+- **Codex (CLI, App, IDE):** Das Plugin bringt die Server bereits mit. Nach der Installation eine neue Sitzung öffnen. Fehlt die Anmeldung, `codex mcp login hippocampus` und `codex mcp login hippocampus-write` ausführen und im Browser anmelden; danach eine neue Sitzung starten. Keinen zusätzlichen Server mit `codex mcp add` anlegen. Bei doppelten Tools zuerst mit `codex mcp list` prüfen, ob daneben ein manueller Eintrag existiert; nur diesen nach Zustimmung entfernen.
 - **Claude Code:** Das Plugin trägt beide Server ein. Stehen sie in `/mcp` auf „needs authentication“, dort jeweils „Authenticate“ wählen. Im Browser die E-Mail-Adresse des Abos eingeben und den Code aus der Mail. Wer lieber einen Schlüssel nutzt, findet „Mit Schlüssel anmelden“ auf derselben Seite.
 - **claude.ai / Claude Desktop:** „Customize“ → „Connectors“ → „Add custom connector“, Name „Hippocampus“, URL `https://hippocampus.nonnast.dev/mcp`, Client-ID und Secret leer lassen, „Connect“. Dasselbe mit „Hippocampus merken“ und `https://hippocampus.nonnast.dev/ingest/mcp`.
 - **Andere Assistenten:** Die Person kann dort sagen: „Richte mir Hippocampus ein: https://hippocampus.nonnast.dev/start“.

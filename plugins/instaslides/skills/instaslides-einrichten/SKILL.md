@@ -10,6 +10,7 @@ Instaslides macht aus YAML (Format **ISPD**) eine animierte HTML-Präsentation. 
 ## 1. Verbindung prüfen
 
 - Sind Tools wie `get_schema`, `validate` und `preview` da, ist der Server verbunden – weiter mit Schritt 2.
+- **Codex (CLI, App, IDE):** Das Plugin bringt die Server bereits mit. Nach der Installation eine neue Sitzung öffnen. Fehlt die Anmeldung, `codex mcp login instaslides` ausführen und im Browser anmelden; danach eine neue Sitzung starten. Keinen zusätzlichen Server mit `codex mcp add` anlegen. Bei doppelten Tools zuerst mit `codex mcp list` prüfen, ob daneben ein manueller Eintrag existiert; nur diesen nach Zustimmung entfernen.
 - **Claude Code:** Das Plugin trägt den Server `instaslides` ein. Steht er in `/mcp` auf „needs authentication“, dort `instaslides` wählen → „Authenticate“ → im Browser anmelden und einmal auf „Connect“ klicken.
 - **claude.ai / Claude Desktop:** „Customize“ → „Connectors“ → „+ Add“ → „Add custom connector“, URL `https://www.instaslides.io/mcp`, „Connect“. Wer auf instaslides.io schon angemeldet ist, wird ohne weitere Rückfrage verbunden; sonst kommt ein E-Mail-Link.
 - Doppelte Tools: einen älteren Eintrag entfernen (`claude mcp remove instaslides`), das Plugin bringt den Server mit.

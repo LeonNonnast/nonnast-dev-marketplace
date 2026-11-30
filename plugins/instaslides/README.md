@@ -44,3 +44,7 @@ Alternative für Arbeit mit lokalen Dateien und Bildern (Live-Vorschau beim Spei
 - „Folie 4 als Chart statt als Liste.“
 - „Exportier die Präsentation als HTML-Datei.“
 - „Hier ist meine Präsentation von letzter Woche (HTML) – füg eine Folie zu den Q4-Zahlen hinzu.“
+
+## Codex
+
+Installation und OAuth-Anmeldung: [Codex-Anleitung im Marketplace](../../README.md#codex-cli-app-ide). Claude-Code-Befehle wie `/mcp` gelten dort nicht.

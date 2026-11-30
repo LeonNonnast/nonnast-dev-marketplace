@@ -10,6 +10,7 @@ Culinari ist ein Kochassistent mit einer **Koch-Familie** aus KI-Köchen (Omas u
 ## 1. Verbindung prüfen
 
 - Sind Tools wie `culinari_get_my_family` da und liefern sie Daten, bist du verbunden – weiter mit Schritt 2.
+- **Codex (CLI, App, IDE):** Das Plugin bringt die Server bereits mit. Nach der Installation eine neue Sitzung öffnen. Fehlt die Anmeldung, `codex mcp login culinari` ausführen und im Browser anmelden; danach eine neue Sitzung starten. Keinen zusätzlichen Server mit `codex mcp add` anlegen. Bei doppelten Tools zuerst mit `codex mcp list` prüfen, ob daneben ein manueller Eintrag existiert; nur diesen nach Zustimmung entfernen.
 - **Claude Code:** Das Plugin bringt den Server `culinari` mit. Fehlt die Anmeldung, bitte die Person, `/mcp` zu öffnen, `culinari` zu wählen und sich im Browser anzumelden (E-Mail eingeben, Link aus der Mail öffnen, „Anmeldung bestätigen“). Das Konto entsteht dabei automatisch, der Einstieg ist kostenlos.
 - **claude.ai / Claude Desktop:** Unter „Customize“ → „Connectors“ → „Add custom connector“ die URL `https://culinari.nonnast.dev/mcp` eintragen, Anmeldung (OAuth) stehen lassen, dann „Connect“.
 - Hängt die Anmeldung: Den Magic Link im **selben Browser** öffnen, in dem die Anmeldung gestartet wurde. Mehr in Skill `culinari-fehler`.

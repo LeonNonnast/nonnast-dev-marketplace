@@ -12,6 +12,8 @@ description: Erklärt Fehlermeldungen und Probleme von Instaslides mit Ursache u
 
 ## Schnellcheck Verbindung (gehosteter Server)
 
+
+- **Codex, Tools fehlen / Anmeldung abgelaufen:** Prüfen, ob `instaslides@nonnast-dev` installiert und aktiviert ist. Eine neue Sitzung öffnen; bei fehlender Anmeldung `codex mcp login instaslides` ausführen und im Browser anmelden. Bestehende manuelle MCP-Einträge mit `codex mcp list` prüfen und nur nach Zustimmung entfernen. Andere Client-Anweisungen (`/mcp`, `claude mcp …`) gelten hier nicht.
 - **Tools fehlen ganz:** Claude Code → `/mcp`; steht `instaslides` auf „needs authentication“ oder „failed“: dort „Authenticate“ wählen und im Browser anmelden. claude.ai: Connector unter „Customize“ → „Connectors“ prüfen und neu verbinden.
 - **401 / „Connect Instaslides (OAuth)“:** Anmeldung abgelaufen oder im Konto getrennt → neu verbinden.
 - **Doppelte Tools:** älteren Eintrag mit `claude mcp remove instaslides` entfernen; das Plugin bringt den Server mit.

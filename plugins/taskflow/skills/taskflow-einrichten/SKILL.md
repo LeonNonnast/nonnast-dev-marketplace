@@ -10,6 +10,7 @@ TaskFlow ist eine Aufgabenverwaltung (Liste, Kanban, Eisenhower, Kalender) mit W
 ## 1. Verbindung prüfen
 
 - Sind Tools wie `start_onboarding` oder `list_tasks` da, bist du verbunden – weiter mit Schritt 2.
+- **Codex (CLI, App, IDE):** Das Plugin bringt die Server bereits mit. Nach der Installation eine neue Sitzung öffnen. Fehlt die Anmeldung, `codex mcp login taskflow` ausführen und im Browser anmelden; danach eine neue Sitzung starten. Keinen zusätzlichen Server mit `codex mcp add` anlegen. Bei doppelten Tools zuerst mit `codex mcp list` prüfen, ob daneben ein manueller Eintrag existiert; nur diesen nach Zustimmung entfernen.
 - **Claude Code:** Das Plugin bringt den Server `taskflow` mit. Bitte die Person, `/mcp` zu öffnen, `taskflow` zu wählen und sich im Browser anzumelden (Microsoft- oder Google-Konto). Auf „Zugriff erlauben?“ für die volle Einrichtung „Alles lesen, schreiben und einstellen“ wählen.
 - **claude.ai / Claude Desktop:** „Customize“ → „Connectors“ → „+ Add“ → „Add custom connector“, Name `TaskFlow`, URL `https://www.task-flow.ai/mcp`. Fragt Claude nach dem OAuth-Client, „Register automatically“ wählen. Danach „Connect“, anmelden, Zugriff erlauben und den Connector im Chat unter „+“ → „Connectors“ einschalten. In Team/Enterprise fügt ein Owner den Connector hinzu.
 - **Ohne Browser-Anmeldung (z. B. Server, CI):** In der Web-App unter „Zugriffe“ ein Zugangstoken (`tfh_…`) erstellen und in Claude Code eintragen:

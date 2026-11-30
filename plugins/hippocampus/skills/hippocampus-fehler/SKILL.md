@@ -11,6 +11,8 @@ description: Erklärt Fehlermeldungen und Probleme von Hippocampus mit Ursache u
 
 ## Schnellcheck Verbindung
 
+
+- **Codex, Tools fehlen / Anmeldung abgelaufen:** Prüfen, ob `hippocampus@nonnast-dev` installiert und aktiviert ist. Eine neue Sitzung öffnen; bei fehlender Anmeldung `codex mcp login hippocampus` und `codex mcp login hippocampus-write` ausführen und im Browser anmelden. Bestehende manuelle MCP-Einträge mit `codex mcp list` prüfen und nur nach Zustimmung entfernen. Andere Client-Anweisungen (`/mcp`, `claude mcp …`) gelten hier nicht.
 - **Tools fehlen ganz:** In Claude Code `/mcp` öffnen. Stehen `hippocampus` oder `hippocampus-write` auf „needs authentication“ oder „failed“, dort „Authenticate“ wählen. In claude.ai die Connectors unter „Customize“ → „Connectors“ prüfen und neu verbinden.
 - **Suchen geht, Merken nicht:** Der Schreib-Server `hippocampus-write` (`/ingest/mcp`) ist nicht verbunden. Er wird getrennt angemeldet.
 - **Doppelte Tools:** alte Einträge mit `claude mcp remove hippocampus` und `claude mcp remove hippocampus-write` entfernen.

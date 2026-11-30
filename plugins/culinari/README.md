@@ -44,3 +44,7 @@ In claude.ai: Custom Connector mit `https://culinari.nonnast.dev/mcp` anlegen un
 - „Speicher das Rezept: https://…“
 - „Lass uns Omas Gulasch kochen.“
 - „Wie viele Kalorien hat eine Portion?“
+
+## Codex
+
+Installation und OAuth-Anmeldung: [Codex-Anleitung im Marketplace](../../README.md#codex-cli-app-ide). Claude-Code-Befehle wie `/mcp` gelten dort nicht.

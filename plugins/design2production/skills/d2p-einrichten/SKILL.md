@@ -10,6 +10,7 @@ Design2Production macht aus einer Vorlage ein Schnittmuster zum Ausdrucken. Der 
 ## 1. Verbindung prüfen
 
 - `d2p.identity.whoami` aufrufen. Antwortet es, ist die Verbindung da – weiter mit Schritt 3.
+- **Codex (CLI, App, IDE):** Das Plugin bringt die Server bereits mit. Nach der Installation eine neue Sitzung öffnen. Fehlt die Anmeldung, `codex mcp login d2p` ausführen und im Browser anmelden; danach eine neue Sitzung starten. Keinen zusätzlichen Server mit `codex mcp add` anlegen. Bei doppelten Tools zuerst mit `codex mcp list` prüfen, ob daneben ein manueller Eintrag existiert; nur diesen nach Zustimmung entfernen.
 - **Claude Code:** Das Plugin trägt den Server `d2p` ein. Steht er in `/mcp` auf „needs authentication“: dort `d2p` wählen → „Authenticate“ → im Browser anmelden, Anmeldelink im selben Browser öffnen, „Zugriff erteilen“.
 - **claude.ai / Claude Desktop:** „Customize“ → „Connectors“ → „+ Add“ → „Add custom connector“, URL `https://d2p.nonnast.dev/mcp`, „Connect“.
 - Doppelte Tools: älteren Eintrag mit `claude mcp remove d2p` entfernen; das Plugin bringt den Server mit.
