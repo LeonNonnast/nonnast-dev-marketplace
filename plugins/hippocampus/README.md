@@ -46,3 +46,7 @@ Transport: Streamable HTTP. Anmeldung: OAuth mit E-Mail-Code (Abo, 14 Tage koste
 - „Was hatten wir zur Architektur von Projekt X entschieden?“
 - „Leg die Entscheidung als ADR ab.“
 - „Welche Projekte habe ich?“
+
+## Codex
+
+Installation und OAuth-Anmeldung: [Codex-Anleitung im Marketplace](../../README.md#codex-cli-app-ide). Claude-Code-Befehle wie `/mcp` gelten dort nicht.

@@ -1,6 +1,6 @@
 # nonnast-dev-marketplace
 
-Plugins für Claude und Codex für die Apps von [nonnast.dev](https://nonnast.dev). Jedes Plugin verbindet den MCP-Server der App und bringt Skills mit, die zeigen, wie man ihn sinnvoll nutzt.
+Plugins für Claude Code und Codex für die Apps von [nonnast.dev](https://nonnast.dev). Jedes App-Plugin verbindet den MCP-Server der App und bringt gemeinsame Skills mit, die zeigen, wie man ihn sinnvoll nutzt.
 
 | Plugin | App | Was es kann |
 |---|---|---|
@@ -9,7 +9,43 @@ Plugins für Claude und Codex für die Apps von [nonnast.dev](https://nonnast.de
 | [`instaslides`](plugins/instaslides) | [Instaslides](https://instaslides.io) – animierte HTML-Präsentationen aus YAML | Folien schreiben, prüfen, Vorschau direkt im Chat, Export als eine HTML-Datei |
 | [`hippocampus`](plugins/hippocampus) | [Hippocampus](https://hippocampus.nonnast.dev) – Langzeitgedächtnis für KI-Assistenten | Entscheidungen (ADRs), Lösungen und Projektwissen merken und wiederfinden |
 | [`design2production`](plugins/design2production) | [Design2Production](https://d2p.nonnast.dev) – digitales Atelier für Schnittmuster | Vorlage aussuchen, Größe wählen, mit Reglern anpassen, auf A4/A3 drucken; Körpermaße bleiben in der App |
-| [`nonnast-dev`](plugins/nonnast-dev) | alle Apps | Sammel-Plugin: installiert alle Plugins auf einmal |
+| [`nonnast-dev`](plugins/nonnast-dev) | alle Apps | Claude-Code-Sammel-Plugin: installiert alle Plugins auf einmal |
+
+## Codex (CLI, App, IDE)
+
+Marketplace hinzufügen und beispielsweise TaskFlow installieren (aktuelle Codex CLI):
+
+```bash
+codex plugin marketplace add https://github.com/LeonNonnast/nonnast-dev-marketplace.git
+codex plugin add taskflow@nonnast-dev
+```
+
+Die Marketplace-ID bleibt `nonnast-dev`; der Anzeigename für Codex ist **Leon.Nonnast.dev**. In einer Codex-Oberfläche mit „Add plugin marketplace“ dieselbe Repository-URL eintragen, nicht die URL der JSON-Datei.
+
+Weitere Apps einzeln mit `codex plugin add culinari@nonnast-dev` installieren; entsprechend `instaslides`, `hippocampus` oder `design2production`. Das Claude-Sammel-Plugin wird in Codex nicht angeboten, weil es nur Claude-Abhängigkeiten enthält. Für alle Apps alle fünf Installationsbefehle ausführen.
+
+Nach der Installation eine neue Codex-Sitzung öffnen. Die Server kommen aus dem Plugin; keine zusätzlichen Einträge mit `codex mcp add` anlegen. Wenn die Installation noch keine Anmeldung gestartet hat, im Terminal beim gewünschten Server anmelden:
+
+| Plugin | Anmeldung |
+|---|---|
+| TaskFlow | `codex mcp login taskflow` |
+| Culinari | `codex mcp login culinari` |
+| Instaslides | `codex mcp login instaslides` |
+| Hippocampus | `codex mcp login hippocampus` und `codex mcp login hippocampus-write` |
+| Design2Production | `codex mcp login d2p` |
+
+Danach eine neue Sitzung starten und beispielsweise „Richte TaskFlow ein“ schreiben. Ein Konto und gegebenenfalls eine Freischaltung oder ein Abo bei der jeweiligen App bleiben erforderlich. Interaktive Ansichten hängen vom Codex-Client ab; die Veröffentlichung im Git-Marketplace ist keine Veröffentlichung im öffentlichen ChatGPT-Verzeichnis.
+
+### Codex-Dateien pflegen
+
+Claude-Manifeste und `.mcp.json` bleiben die Quelle. Gemeinsame Skills liegen weiterhin nur einmal unter `plugins/<name>/skills/`. Der Generator erzeugt `.agents/plugins/marketplace.json` und die `.codex-plugin/plugin.json` je App mit Anzeigeinformationen, Skills und vorhandener MCP-Datei. Der Start-Prompt ruft die Einrichtung auf; ein automatisch gestarteter Einrichtungsdialog wird nicht vorausgesetzt:
+
+```bash
+node scripts/sync-codex.mjs
+node scripts/sync-codex.mjs --check
+```
+
+Bei Änderungen die generierten Dateien mit einchecken; die CI prüft auf Abweichungen. Neue App-Plugins benötigen auch Anzeigeinformationen in `scripts/sync-codex.mjs`. Die unterstützten Formate beschreibt [OpenAI](https://developers.openai.com/plugins/build/plugins).
 
 ## Claude Code
 

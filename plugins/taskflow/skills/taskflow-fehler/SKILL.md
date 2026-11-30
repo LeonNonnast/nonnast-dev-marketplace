@@ -12,6 +12,8 @@ Fehler kommen als `<code>: <message>` (Codes: `not_found`, `conflict`, `validati
 3. Ursache nennen, Lösung ausführen bzw. der Person den nötigen Schritt sagen. Nichts ohne Zustimmung ändern.
 
 ## Schnellcheck Verbindung
+
+- **Codex, Tools fehlen / Anmeldung abgelaufen:** Prüfen, ob `taskflow@nonnast-dev` installiert und aktiviert ist. Eine neue Sitzung öffnen; bei fehlender Anmeldung `codex mcp login taskflow` ausführen und im Browser anmelden. Bestehende manuelle MCP-Einträge mit `codex mcp list` prüfen und nur nach Zustimmung entfernen. Andere Client-Anweisungen (`/mcp`, `claude mcp …`) gelten hier nicht.
 - **Tools fehlen ganz / 401 `Authentication required` / `Invalid or expired token`:** Claude Code → `/mcp` → `taskflow` → neu anmelden. claude.ai → Connector „Connect“. Die Anmeldung bleibt bestehen, wenn sie mindestens alle 30 Tage genutzt wird.
 - **Nur Lese-Tools sichtbar:** Die Verbindung wurde nur mit Lesezugriff erlaubt. Neu verbinden und auf „Zugriff erlauben?“ Schreiben erlauben.
 - **Server nicht erreichbar (404, „endpoint not found“):** TaskFlow ist gerade nicht erreichbar; später erneut versuchen.

@@ -43,3 +43,7 @@ Die angebotenen Tools hängen vom erteilten Zugriff ab (lesen / schreiben / eins
 - „Plan das Projekt Website-Relaunch bis Ende Januar.“
 - „Leg eine Routine an: jeden Montag 8 Uhr Wochenüberblick.“
 - „Wie viele offene Aufgaben habe ich pro Projekt?“
+
+## Codex
+
+Installation und OAuth-Anmeldung: [Codex-Anleitung im Marketplace](../../README.md#codex-cli-app-ide). Claude-Code-Befehle wie `/mcp` gelten dort nicht.

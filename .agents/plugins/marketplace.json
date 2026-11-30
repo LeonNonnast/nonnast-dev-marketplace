@@ -1,0 +1,68 @@
+{
+  "name": "nonnast-dev",
+  "interface": {
+    "displayName": "Leon.Nonnast.dev"
+  },
+  "plugins": [
+    {
+      "name": "culinari",
+      "source": {
+        "source": "local",
+        "path": "./plugins/culinari"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Other"
+    },
+    {
+      "name": "taskflow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/taskflow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "instaslides",
+      "source": {
+        "source": "local",
+        "path": "./plugins/instaslides"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "hippocampus",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hippocampus"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "design2production",
+      "source": {
+        "source": "local",
+        "path": "./plugins/design2production"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

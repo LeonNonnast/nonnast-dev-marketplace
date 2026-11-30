@@ -1,7 +1,7 @@
 {
   "name": "design2production",
   "description": "Design2Production – digitales Atelier für Schnittmuster: Vorlage aussuchen, Konfektionsgröße wählen, Länge und Weite mit Reglern anpassen und das Schnittmuster auf A4 oder A3 zu Hause drucken. Gehosteter MCP-Server mit Anmeldung per E-Mail-Link (OAuth); Körpermaße bleiben in der App.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Leon Nonnast",
     "url": "https://nonnast.dev"

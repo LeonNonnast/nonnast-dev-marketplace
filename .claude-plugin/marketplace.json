@@ -6,8 +6,8 @@
     "url": "https://nonnast.dev"
   },
   "metadata": {
-    "description": "Claude-Plugins für die Apps von nonnast.dev: MCP-Server plus Skills, die zeigen, wie man sie nutzt.",
-    "version": "0.2.0"
+    "description": "Plugins für Claude Code und Codex für die Apps von nonnast.dev: MCP-Server plus gemeinsame Skills.",
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -31,7 +31,7 @@
       "name": "culinari",
       "source": "./plugins/culinari",
       "description": "Culinari – Kochassistent mit KI-Koch-Familie: Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte (BLS 4.0) und Schritt-für-Schritt-Kochen.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "category": "productivity",
       "keywords": [
         "kochen",
@@ -48,7 +48,7 @@
       "name": "taskflow",
       "source": "./plugins/taskflow",
       "description": "TaskFlow – Aufgabenverwaltung im Browser und direkt im Chat: Aufgaben aus Mails und Meetings erfassen, Tages- und Wochenüberblick, Projekte mit Unteraufgaben planen, Routinen.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "aufgaben",
@@ -64,7 +64,7 @@
       "name": "instaslides",
       "source": "./plugins/instaslides",
       "description": "Instaslides – animierte HTML-Präsentationen aus YAML: Folien schreiben lassen, prüfen, Vorschau direkt im Chat und Export als eine HTML-Datei. Gehosteter MCP-Server, Anmeldung per E-Mail-Link.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "productivity",
       "keywords": [
         "praesentation",
@@ -80,7 +80,7 @@
       "name": "hippocampus",
       "source": "./plugins/hippocampus",
       "description": "Hippocampus – Langzeitgedächtnis für KI-Assistenten: Projekte, Entscheidungen (ADRs), Lösungen und Notizen merken und wiederfinden, gemeinsam für alle verbundenen Assistenten.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "gedaechtnis",
@@ -96,7 +96,7 @@
       "name": "design2production",
       "source": "./plugins/design2production",
       "description": "Design2Production – digitales Atelier für Schnittmuster: Vorlage aussuchen, Konfektionsgröße wählen, Länge und Weite mit Reglern anpassen und auf A4 oder A3 zu Hause drucken. Gehosteter MCP-Server, Anmeldung per E-Mail-Link; Körpermaße bleiben in der App.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "naehen",

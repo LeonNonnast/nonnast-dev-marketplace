@@ -42,3 +42,7 @@ Ausführliche Anleitungen für Assistenten (auch ChatGPT): https://d2p.nonnast.d
 - „Ich möchte einen einfachen Rock in Größe 38 nähen.“
 - „Mach den Rock 5 cm länger und druck ihn auf A4.“
 - „Was ist der Stand bei meinem Kinderkleid?“
+
+## Codex
+
+Installation und OAuth-Anmeldung: [Codex-Anleitung im Marketplace](../../README.md#codex-cli-app-ide). Claude-Code-Befehle wie `/mcp` gelten dort nicht.

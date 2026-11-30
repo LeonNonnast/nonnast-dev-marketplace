@@ -11,6 +11,8 @@ description: Erklärt Fehlermeldungen und Probleme von Design2Production mit Urs
 
 ## Schnellcheck Verbindung
 
+
+- **Codex, Tools fehlen / Anmeldung abgelaufen:** Prüfen, ob `design2production@nonnast-dev` installiert und aktiviert ist. Eine neue Sitzung öffnen; bei fehlender Anmeldung `codex mcp login d2p` ausführen und im Browser anmelden. Bestehende manuelle MCP-Einträge mit `codex mcp list` prüfen und nur nach Zustimmung entfernen. Andere Client-Anweisungen (`/mcp`, `claude mcp …`) gelten hier nicht.
 - **Tools fehlen ganz:** Claude Code → `/mcp`; steht `d2p` auf „needs authentication“ oder „failed“: „Authenticate“ und im Browser anmelden. claude.ai: Connector unter „Customize“ → „Connectors“ neu verbinden.
 - **401 / Anmeldung abgelaufen oder in der App getrennt:** neu verbinden.
 - **Kein Anmeldelink kommt:** Zugang nur mit Einladung (Warteliste https://d2p.nonnast.dev/warteliste); Spam-Ordner prüfen; den Link im selben Browser öffnen, in dem die Anmeldung begonnen wurde.

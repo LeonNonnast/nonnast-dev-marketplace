@@ -11,6 +11,8 @@ description: Erklärt Fehlermeldungen und Verbindungsprobleme von Culinari mit U
 
 ## Schnellcheck Verbindung
 
+
+- **Codex, Tools fehlen / Anmeldung abgelaufen:** Prüfen, ob `culinari@nonnast-dev` installiert und aktiviert ist. Eine neue Sitzung öffnen; bei fehlender Anmeldung `codex mcp login culinari` ausführen und im Browser anmelden. Bestehende manuelle MCP-Einträge mit `codex mcp list` prüfen und nur nach Zustimmung entfernen. Andere Client-Anweisungen (`/mcp`, `claude mcp …`) gelten hier nicht.
 - **Tools fehlen ganz:** Claude Code → `/mcp` öffnen; steht `culinari` auf „failed“ oder „needs authentication“, dort anmelden. claude.ai → Connector unter „Customize“ → „Connectors“ prüfen und „Connect“ wählen.
 - **Anmeldung hängt bei „Connect“:** Den Magic Link im selben Browser öffnen, in dem die Anmeldung begonnen hat. Höchstens 3 Links pro Stunde – sonst kurz warten.
 - **Server nicht erreichbar (404, „endpoint not found“):** Culinari ist gerade nicht erreichbar. Später erneut versuchen; Status in der Web-App https://culinari.nonnast.dev prüfen.

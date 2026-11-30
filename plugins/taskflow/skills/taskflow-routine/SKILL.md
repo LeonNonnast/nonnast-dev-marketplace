@@ -19,7 +19,7 @@ TaskFlow führt selbst nichts zeitgesteuert aus. Eine Routine ist eine **Beschre
    - Rückfrage: Vorschläge immer bestätigen lassen, nichts automatisch anlegen
    ```
 4. Ganzen neuen Text zeigen; nach dem Ja `set_instructions(project_id, markdown, expected_version)`.
-5. Einplanen im Client – Claude Code: mit `/schedule` einen wiederkehrenden Lauf anlegen, der „Führe die TaskFlow-Routine ‚Morgen-Inbox‘ im Projekt <Name> aus“ startet. In claude.ai die Routine bei Bedarf per Zuruf starten.
+5. Einplanen im Client – Claude Code: mit `/schedule` einen wiederkehrenden Lauf anlegen, der „Führe die TaskFlow-Routine ‚Morgen-Inbox‘ im Projekt <Name> aus“ startet. Codex: nur einen tatsächlich verfügbaren Automationsplaner verwenden und vor dem Anlegen die Zustimmung einholen; ohne Planer die Routine auf Zuruf ausführen. Keine Claude-Befehle wie `/schedule` oder `/loop` in Codex verwenden. In claude.ai die Routine bei Bedarf per Zuruf starten.
 
 ## Routine ausführen
 1. `get_instructions(project_id)` und den Abschnitt `## Routine: <Name>` lesen.
