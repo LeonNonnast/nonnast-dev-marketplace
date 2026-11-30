@@ -8,7 +8,11 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const check = process.argv.includes('--check');
 const catalog = JSON.parse(await readFile(path.join(root, '.claude-plugin/marketplace.json'), 'utf8'));
 const presentation = {
-  culinari: ['Culinari', 'Kochen und Mahlzeiten planen'],
+  culinari: ['Culinari', 'Kochen mit deiner KI-Familie', 'Other', [
+    'Richte mir Culinari ein.',
+    'Plane meine Abendessen für nächste Woche.',
+    'Hilf mir beim Kochen meines gespeicherten Rezepts.',
+  ]],
   taskflow: ['TaskFlow', 'Aufgaben und Projekte planen'],
   instaslides: ['Instaslides', 'Präsentationen erstellen'],
   hippocampus: ['Hippocampus', 'Projektwissen merken'],
@@ -45,7 +49,7 @@ for (const entry of catalog.plugins) {
     continue;
   }
   if (manifest.name !== entry.name || manifest.version !== entry.version) throw new Error(`Name/Version abweichend: ${entry.name}`);
-  const [displayName, shortDescription] = presentation[entry.name] ?? [];
+  const [displayName, shortDescription, category = 'Productivity', defaultPrompt = `Richte ${displayName} ein und zeige mir die ersten Schritte.`] = presentation[entry.name] ?? [];
   if (!displayName || shortDescription.length > 30) throw new Error(`Anzeigeinformationen fehlen: ${entry.name}`);
   const mcp = JSON.parse(await readFile(path.join(directory, '.mcp.json'), 'utf8'));
   if (!Object.keys(mcp.mcpServers ?? {}).length) throw new Error(`MCP fehlt: ${entry.name}`);
@@ -62,17 +66,17 @@ for (const entry of catalog.plugins) {
     mcpServers: './.mcp.json',
     interface: {
       displayName, shortDescription, longDescription: description,
-      developerName: author.name, category: 'Productivity', capabilities: ['Read', 'Write'],
+      developerName: author.name, category, capabilities: ['Read', 'Write'],
       websiteURL: homepage,
       ...(manifest.privacyPolicyUrl ? { privacyPolicyURL: manifest.privacyPolicyUrl } : {}),
       logo: './.claude-plugin/icon.png', composerIcon: './.claude-plugin/icon.png',
-      defaultPrompt: `Richte ${displayName} ein und zeige mir die ersten Schritte.`,
+      defaultPrompt,
     },
   });
   plugins.push({
     name, source: { source: 'local', path: entry.source },
     policy: { installation: 'AVAILABLE', authentication: 'ON_INSTALL' },
-    category: 'Productivity',
+    category,
   });
 }
 

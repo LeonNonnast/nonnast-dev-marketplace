@@ -1,7 +1,7 @@
 {
   "name": "culinari",
   "description": "Culinari – Kochassistent mit KI-Koch-Familie: Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte (BLS 4.0) und Schritt-für-Schritt-Kochen. Verbindet den Culinari-MCP-Server (OAuth, Anmeldung per E-Mail-Link) und bringt Skills für die typischen Abläufe mit.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "Leon Nonnast",
     "url": "https://nonnast.dev"

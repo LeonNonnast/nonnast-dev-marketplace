@@ -1,7 +1,7 @@
 {
   "name": "culinari",
   "description": "Culinari – Kochassistent mit KI-Koch-Familie: Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte (BLS 4.0) und Schritt-für-Schritt-Kochen. Verbindet den Culinari-MCP-Server (OAuth, Anmeldung per E-Mail-Link) und bringt Skills für die typischen Abläufe mit.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "Leon Nonnast",
     "url": "https://nonnast.dev"
@@ -23,10 +23,10 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Culinari",
-    "shortDescription": "Kochen und Mahlzeiten planen",
+    "shortDescription": "Kochen mit deiner KI-Familie",
     "longDescription": "Culinari – Kochassistent mit KI-Koch-Familie: Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte (BLS 4.0) und Schritt-für-Schritt-Kochen. Verbindet den Culinari-MCP-Server (OAuth, Anmeldung per E-Mail-Link) und bringt Skills für die typischen Abläufe mit.",
     "developerName": "Leon Nonnast",
-    "category": "Productivity",
+    "category": "Other",
     "capabilities": [
       "Read",
       "Write"
@@ -35,6 +35,10 @@
     "privacyPolicyURL": "https://culinari.nonnast.dev/legal",
     "logo": "./.claude-plugin/icon.png",
     "composerIcon": "./.claude-plugin/icon.png",
-    "defaultPrompt": "Richte Culinari ein und zeige mir die ersten Schritte."
+    "defaultPrompt": [
+      "Richte mir Culinari ein.",
+      "Plane meine Abendessen für nächste Woche.",
+      "Hilf mir beim Kochen meines gespeicherten Rezepts."
+    ]
   }
 }
