@@ -117,7 +117,12 @@ Plugins gibt es dort nicht direkt; du kombinierst Connector und Skills:
 
 ## Mitmachen / eigenes Plugin
 
-Aufbau und Checkliste: [`.claude/skills/plugin-aufbau/SKILL.md`](.claude/skills/plugin-aufbau/SKILL.md). Prüfen mit:
+Die gemeinsamen Projektvorgaben stehen in [AGENTS.md](AGENTS.md).
+Der Skill [plugin-aufbau](.agents/skills/plugin-aufbau/SKILL.md) beschreibt das
+Erstellen und Pflegen von Claude- und Codex-Plugins mit gemeinsamen Workflow-Skills.
+Er liegt unter `.agents/skills/`; Claude nutzt dieselbe Datei über einen Symlink
+unter `.claude/skills/`. `CLAUDE.md` importiert die zentralen Vorgaben aus `AGENTS.md`.
+Prüfen mit:
 
 ```bash
 claude plugin validate .
