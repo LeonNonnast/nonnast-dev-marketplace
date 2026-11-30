@@ -11,6 +11,19 @@
 
 Dann `/mcp` → `culinari` → im Browser anmelden: E-Mail eingeben, Link aus der Mail öffnen, „Anmeldung bestätigen“. Das Konto entsteht dabei automatisch; der Einstieg (Free) ist kostenlos.
 
+### Codex
+
+```bash
+codex plugin marketplace add LeonNonnast/nonnast-dev-marketplace
+codex plugin add culinari@nonnast-dev
+codex mcp login culinari
+```
+
+Danach einen neuen Codex-Chat öffnen und „Richte mir Culinari ein“ schreiben.
+Das Codex-Manifest unter `.codex-plugin/plugin.json` bindet dieselben acht Skills
+und die gemeinsame `.mcp.json` ein. Die Installation erfolgt lokal; eine öffentliche
+OpenAI-Store-Einreichung ist damit nicht verbunden.
+
 In claude.ai: Custom Connector mit `https://culinari.nonnast.dev/mcp` anlegen und die Skills als ZIP hochladen (siehe Haupt-README).
 
 ## MCP-Server
