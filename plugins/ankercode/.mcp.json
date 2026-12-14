@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ankercode": {
+      "type": "http",
+      "url": "https://ankercode-production-57fe80de.up.railway.app/mcp"
+    }
+  }
+}

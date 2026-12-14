@@ -17,6 +17,7 @@ const presentation = {
   instaslides: ['Instaslides', 'Präsentationen erstellen'],
   hippocampus: ['Hippocampus', 'Projektwissen merken'],
   design2production: ['Design2Production', 'Schnittmuster gestalten'],
+  ankercode: ['Ankercode', 'Interviews deduktiv codieren'],
 };
 const plugins = [];
 let stale = false;
