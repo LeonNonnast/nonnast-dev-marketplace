@@ -9,6 +9,7 @@ Sammel-Plugin: Eine Installation holt alle Plugins dieses Marketplace als Abhän
 | [`instaslides`](../instaslides) | Instaslides – animierte HTML-Präsentationen aus YAML |
 | [`hippocampus`](../hippocampus) | Hippocampus – Langzeitgedächtnis für KI-Assistenten |
 | [`design2production`](../design2production) | Design2Production – digitales Atelier für Schnittmuster |
+| [`ask-me`](../ask-me) | ask me – Rückfragen als Formular im Chat |
 
 ## Installation (Claude Code)
 
@@ -17,6 +18,6 @@ Sammel-Plugin: Eine Installation holt alle Plugins dieses Marketplace als Abhän
 /plugin install nonnast-dev@nonnast-dev
 ```
 
-Danach `/mcp` öffnen und bei jedem Server einmal „Authenticate“ wählen: `culinari`, `taskflow`, `instaslides`, `hippocampus`, `hippocampus-write` und `d2p`.
+Danach `/mcp` öffnen und bei jedem Server einmal „Authenticate“ wählen: `culinari`, `taskflow`, `instaslides`, `hippocampus`, `hippocampus-write` und `d2p`. `ask-me` braucht keine Anmeldung.
 
 Wer nur einzelne Apps will, installiert die Plugins einzeln (siehe Haupt-README). Das Sammel-Plugin selbst enthält keine eigenen Skills oder Server.

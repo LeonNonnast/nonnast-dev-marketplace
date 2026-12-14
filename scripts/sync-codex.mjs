@@ -17,7 +17,13 @@ const presentation = {
   instaslides: ['Instaslides', 'Präsentationen erstellen'],
   hippocampus: ['Hippocampus', 'Projektwissen merken'],
   design2production: ['Design2Production', 'Schnittmuster gestalten'],
+  'ask-me': ['ask me', 'Rückfragen als Formular', 'Productivity', [
+    'Richte mir ask me ein.',
+    'Stell mir deine offenen Fragen mit ask me.',
+  ]],
 };
+// Server ohne Anmeldung: keine OAuth-Abfrage bei der Installation.
+const withoutLogin = new Set(['ask-me']);
 const plugins = [];
 let stale = false;
 
@@ -75,7 +81,7 @@ for (const entry of catalog.plugins) {
   });
   plugins.push({
     name, source: { source: 'local', path: entry.source },
-    policy: { installation: 'AVAILABLE', authentication: 'ON_INSTALL' },
+    policy: { installation: 'AVAILABLE', authentication: withoutLogin.has(name) ? 'ON_USE' : 'ON_INSTALL' },
     category,
   });
 }

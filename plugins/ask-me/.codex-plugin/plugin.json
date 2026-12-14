@@ -1,0 +1,43 @@
+{
+  "name": "ask-me",
+  "description": "ask me – Rückfragen als ruhiges Formular direkt im Chat: eine Frage je Seite mit dem Grund dafür, Auswahl, Mehrfachauswahl, Regler für Spannen, eigene Antworten und eine Übersicht vor dem Absenden. Die Antworten kommen als deine Nachricht zurück. Kostenlos, ohne Konto und ohne Anmeldung; der Server speichert nichts.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Leon Nonnast",
+    "url": "https://nonnast.dev"
+  },
+  "homepage": "https://ask.nonnast.dev",
+  "repository": "https://github.com/LeonNonnast/nonnast-dev-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "fragebogen",
+    "rueckfragen",
+    "formular",
+    "wizard",
+    "questionnaire",
+    "elicitation",
+    "mcp-app",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ask me",
+    "shortDescription": "Rückfragen als Formular",
+    "longDescription": "ask me – Rückfragen als ruhiges Formular direkt im Chat: eine Frage je Seite mit dem Grund dafür, Auswahl, Mehrfachauswahl, Regler für Spannen, eigene Antworten und eine Übersicht vor dem Absenden. Die Antworten kommen als deine Nachricht zurück. Kostenlos, ohne Konto und ohne Anmeldung; der Server speichert nichts.",
+    "developerName": "Leon Nonnast",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://ask.nonnast.dev",
+    "privacyPolicyURL": "https://ask.nonnast.dev/datenschutz",
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png",
+    "defaultPrompt": [
+      "Richte mir ask me ein.",
+      "Stell mir deine offenen Fragen mit ask me."
+    ]
+  }
+}
