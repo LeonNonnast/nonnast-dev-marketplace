@@ -17,6 +17,11 @@ const presentation = {
   instaslides: ['Instaslides', 'Präsentationen erstellen'],
   hippocampus: ['Hippocampus', 'Projektwissen merken'],
   design2production: ['Design2Production', 'Schnittmuster gestalten'],
+  'coach-desk': ['Coach Desk', 'Training im Team planen', 'Productivity', [
+    'Richte Coach Desk ein.',
+    'Plan mir das nächste Training meiner Gruppe.',
+    'Trag ein, wer heute beim Training war.',
+  ]],
 };
 const plugins = [];
 let stale = false;

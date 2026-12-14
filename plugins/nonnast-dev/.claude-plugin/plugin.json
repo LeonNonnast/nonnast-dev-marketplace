@@ -1,7 +1,7 @@
 {
   "name": "nonnast-dev",
-  "description": "Alle Apps von nonnast.dev mit einer Installation: installiert Culinari, TaskFlow, Instaslides, Hippocampus und Design2Production samt MCP-Servern und Skills.",
-  "version": "0.1.0",
+  "description": "Alle Apps von nonnast.dev mit einer Installation: installiert Culinari, TaskFlow, Instaslides, Hippocampus, Design2Production und Coach Desk samt MCP-Servern und Skills.",
+  "version": "0.2.0",
   "author": {
     "name": "Leon Nonnast",
     "url": "https://nonnast.dev"
@@ -15,13 +15,15 @@
     "taskflow",
     "instaslides",
     "hippocampus",
-    "design2production"
+    "design2production",
+    "coach-desk"
   ],
   "dependencies": [
     "culinari",
     "taskflow",
     "instaslides",
     "hippocampus",
-    "design2production"
+    "design2production",
+    "coach-desk"
   ]
 }
