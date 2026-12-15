@@ -65,6 +65,30 @@
       "category": "Productivity"
     },
     {
+      "name": "coach-desk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/coach-desk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ankercode",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ankercode"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "ask-me",
       "source": {
         "source": "local",

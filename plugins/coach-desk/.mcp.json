@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "coach-desk": {
+      "type": "http",
+      "url": "https://coach-desk-production-7c4fb993.up.railway.app/mcp"
+    }
+  }
+}

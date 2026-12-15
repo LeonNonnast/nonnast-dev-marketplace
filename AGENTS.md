@@ -2,7 +2,7 @@
 
 Öffentlicher Marketplace für **Claude- und Codex-Plugins** der Apps von nonnast.dev.
 Die Plugins verbinden Remote-MCP-Server und liefern Skills für deren Nutzung.
-Alle fünf App-Plugins haben Claude- und Codex-Manifeste. Neue App-Plugins werden
+Alle acht App-Plugins haben Claude- und Codex-Manifeste. Neue App-Plugins werden
 für beide Clients angelegt, sofern die Aufgabe keinen einzelnen Client vorgibt.
 
 ## Verbindlicher Einstieg
@@ -17,7 +17,8 @@ entdeckt. `CLAUDE.md` importiert diese `AGENTS.md` für Claude Code.
 ## Projektkontext
 
 - Plugins: `plugins/culinari`, `plugins/taskflow`, `plugins/instaslides`,
-  `plugins/hippocampus`, `plugins/design2production`.
+  `plugins/hippocampus`, `plugins/design2production`, `plugins/coach-desk`,
+  `plugins/ankercode`, `plugins/ask-me`.
 - `plugins/nonnast-dev` ist das bestehende Claude-Sammel-Plugin mit Abhängigkeiten.
   Neue Plugins im Katalog und in der README-Tabelle ergänzen; das Sammel-Plugin
   passend nachziehen. Codex-Unterstützung des Sammel-Plugins separat prüfen.

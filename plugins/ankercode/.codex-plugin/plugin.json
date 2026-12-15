@@ -1,0 +1,41 @@
+{
+  "name": "ankercode",
+  "description": "Ankercode – deduktives Codieren qualitativer Interviews und Dokumente nach Mayring und Kuckartz: Codebuch importieren, Claude schlägt begründete Codierungen vor, du prüfst Absatz für Absatz im Navigator, Übereinstimmung (Cohens Kappa). Transkripte liegen verschlüsselt und nur während der Bearbeitung beim Dienst. Gehosteter MCP-Server mit Anmeldung per Zugangscode (OAuth), im Abo.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Leon Nonnast",
+    "url": "https://nonnast.dev"
+  },
+  "homepage": "https://ankercode-production-57fe80de.up.railway.app",
+  "repository": "https://github.com/LeonNonnast/nonnast-dev-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "qualitative-forschung",
+    "codieren",
+    "interviews",
+    "codebuch",
+    "mayring",
+    "kuckartz",
+    "qda",
+    "qualitative-research",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Ankercode",
+    "shortDescription": "Interviews deduktiv codieren",
+    "longDescription": "Ankercode – deduktives Codieren qualitativer Interviews und Dokumente nach Mayring und Kuckartz: Codebuch importieren, Claude schlägt begründete Codierungen vor, du prüfst Absatz für Absatz im Navigator, Übereinstimmung (Cohens Kappa). Transkripte liegen verschlüsselt und nur während der Bearbeitung beim Dienst. Gehosteter MCP-Server mit Anmeldung per Zugangscode (OAuth), im Abo.",
+    "developerName": "Leon Nonnast",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://ankercode-production-57fe80de.up.railway.app",
+    "privacyPolicyURL": "https://ankercode-production-57fe80de.up.railway.app/datenschutz",
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png",
+    "defaultPrompt": "Richte Ankercode ein und zeige mir die ersten Schritte."
+  }
+}
