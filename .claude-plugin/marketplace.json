@@ -148,7 +148,7 @@
       "name": "ask-me",
       "source": "./plugins/ask-me",
       "description": "ask me – Rückfragen als ruhiges Formular direkt im Chat: eine Frage je Seite mit Grund, Auswahl, Regler für Spannen, eigene Antworten und Übersicht vor dem Absenden. Kostenlos, ohne Konto und ohne Anmeldung; der Server speichert nichts.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "fragebogen",
