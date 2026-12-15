@@ -1,0 +1,23 @@
+{
+  "name": "coach-desk",
+  "description": "Coach Desk (Trainingsplaner) – das Trainingsgedächtnis deines Teams: Einheiten planen, Technikkatalog pflegen, Saison- und Quartalsziele, Anwesenheit und Fortschritt je Athlet festhalten. Gehosteter MCP-Server, Anmeldung per E-Mail-Link (OAuth); Entwürfe des Assistenten bestätigt das Team in der App.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Leon Nonnast",
+    "url": "https://nonnast.dev"
+  },
+  "homepage": "https://coach-desk-production-7c4fb993.up.railway.app",
+  "repository": "https://github.com/LeonNonnast/nonnast-dev-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "training",
+    "trainer",
+    "verein",
+    "sport",
+    "judo",
+    "trainingsplan",
+    "coaching",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://coach-desk-production-7c4fb993.up.railway.app/datenschutz"
+}

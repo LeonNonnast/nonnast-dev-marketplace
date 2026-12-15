@@ -9,6 +9,7 @@ Plugins für Claude Code und Codex für die Apps von [nonnast.dev](https://nonna
 | [`instaslides`](plugins/instaslides) | [Instaslides](https://instaslides.io) – animierte HTML-Präsentationen aus YAML | Folien schreiben, prüfen, Vorschau direkt im Chat, Export als eine HTML-Datei |
 | [`hippocampus`](plugins/hippocampus) | [Hippocampus](https://hippocampus.nonnast.dev) – Langzeitgedächtnis für KI-Assistenten | Entscheidungen (ADRs), Lösungen und Projektwissen merken und wiederfinden |
 | [`design2production`](plugins/design2production) | [Design2Production](https://d2p.nonnast.dev) – digitales Atelier für Schnittmuster | Vorlage aussuchen, Größe wählen, mit Reglern anpassen, auf A4/A3 drucken; Körpermaße bleiben in der App |
+| [`coach-desk`](plugins/coach-desk) | [Coach Desk](https://coach-desk-production-7c4fb993.up.railway.app) – Trainingsplaner für Trainer im Leistungs- und Vereinssport | Einheiten aus Teamkontext und Technikkatalog planen, Techniken erfassen, Saisonziele, Anwesenheit und Fortschritt je Athlet |
 | [`ankercode`](plugins/ankercode) | [Ankercode](https://ankercode-production-57fe80de.up.railway.app) – deduktives Codieren qualitativer Interviews | Codebuch importieren, begründete Codiervorschläge, Prüfung im Navigator, Übereinstimmung (Kappa); im Abo mit Zugangscode |
 | [`nonnast-dev`](plugins/nonnast-dev) | alle Apps | Claude-Code-Sammel-Plugin: installiert alle Plugins auf einmal |
 
@@ -23,7 +24,7 @@ codex plugin add taskflow@nonnast-dev
 
 Die Marketplace-ID bleibt `nonnast-dev`; der Anzeigename für Codex ist **Leon.Nonnast.dev**. In einer Codex-Oberfläche mit „Add plugin marketplace“ dieselbe Repository-URL eintragen, nicht die URL der JSON-Datei.
 
-Weitere Apps einzeln mit `codex plugin add culinari@nonnast-dev` installieren; entsprechend `instaslides`, `hippocampus`, `design2production` oder `ankercode`. Das Claude-Sammel-Plugin wird in Codex nicht angeboten, weil es nur Claude-Abhängigkeiten enthält. Für alle Apps alle sechs Installationsbefehle ausführen.
+Weitere Apps einzeln mit `codex plugin add culinari@nonnast-dev` installieren; entsprechend `instaslides`, `hippocampus`, `design2production`, `coach-desk` oder `ankercode`. Das Claude-Sammel-Plugin wird in Codex nicht angeboten, weil es nur Claude-Abhängigkeiten enthält. Für alle Apps alle sieben Installationsbefehle ausführen.
 
 Nach der Installation eine neue Codex-Sitzung öffnen. Die Server kommen aus dem Plugin; keine zusätzlichen Einträge mit `codex mcp add` anlegen. Wenn die Installation noch keine Anmeldung gestartet hat, im Terminal beim gewünschten Server anmelden:
 
@@ -34,6 +35,7 @@ Nach der Installation eine neue Codex-Sitzung öffnen. Die Server kommen aus dem
 | Instaslides | `codex mcp login instaslides` |
 | Hippocampus | `codex mcp login hippocampus` und `codex mcp login hippocampus-write` |
 | Design2Production | `codex mcp login d2p` |
+| Coach Desk | `codex mcp login coach-desk` |
 | Ankercode | `codex mcp login ankercode` (im Browser den Zugangscode eingeben) |
 
 Danach eine neue Sitzung starten und beispielsweise „Richte TaskFlow ein“ schreiben. Ein Konto und gegebenenfalls eine Freischaltung oder ein Abo bei der jeweiligen App bleiben erforderlich. Interaktive Ansichten hängen vom Codex-Client ab; die Veröffentlichung im Git-Marketplace ist keine Veröffentlichung im öffentlichen ChatGPT-Verzeichnis.
@@ -58,9 +60,9 @@ Alles auf einmal:
 /plugin install nonnast-dev@nonnast-dev
 ```
 
-Oder einzeln: `/plugin install culinari@nonnast-dev` (bzw. `taskflow`, `instaslides`, `hippocampus`, `design2production`, `ankercode`).
+Oder einzeln: `/plugin install culinari@nonnast-dev` (bzw. `taskflow`, `instaslides`, `hippocampus`, `design2production`, `coach-desk`, `ankercode`).
 
-Danach `/mcp` öffnen, jeden Server (`culinari`, `taskflow`, `instaslides`, `hippocampus`, `hippocampus-write`, `d2p`, `ankercode`) wählen und im Browser anmelden. Die Skills greifen automatisch, z. B. bei „Plan mir die Woche“, „Was steht heute an?“ oder „Merk dir das“.
+Danach `/mcp` öffnen, jeden Server (`culinari`, `taskflow`, `instaslides`, `hippocampus`, `hippocampus-write`, `d2p`, `coach-desk`, `ankercode`) wählen und im Browser anmelden. Die Skills greifen automatisch, z. B. bei „Plan mir die Woche“, „Was steht heute an?“ oder „Merk dir das“.
 
 Hast du einen Server schon vorher mit `claude mcp add` eingetragen, entferne den alten Eintrag (`claude mcp remove culinari`), damit die Tools nicht doppelt erscheinen.
 
@@ -113,6 +115,7 @@ Plugins gibt es dort nicht direkt; du kombinierst Connector und Skills:
    - Instaslides: `https://www.instaslides.io/mcp` (Präsentationen erscheinen direkt im Chat)
    - Hippocampus: `https://hippocampus.nonnast.dev/mcp` (Suchen) und `https://hippocampus.nonnast.dev/ingest/mcp` (Merken), zwei Connectors
    - Design2Production: `https://d2p.nonnast.dev/mcp` (Zugang derzeit mit Einladung)
+   - Coach Desk: `https://coach-desk-production-7c4fb993.up.railway.app/mcp`
    - Ankercode: `https://ankercode-production-57fe80de.up.railway.app/mcp` (Anmeldung mit dem Zugangscode aus der [Registrierung](https://ankercode-production-57fe80de.up.railway.app/registrieren); Navigator direkt im Chat)
 
    Anmeldung (OAuth) stehen lassen, dann „Connect“.
