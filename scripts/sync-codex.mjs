@@ -22,6 +22,7 @@ const presentation = {
     'Plan mir das nächste Training meiner Gruppe.',
     'Trag ein, wer heute beim Training war.',
   ]],
+  ankercode: ['Ankercode', 'Interviews deduktiv codieren'],
 };
 const plugins = [];
 let stale = false;
