@@ -7,14 +7,14 @@
   },
   "metadata": {
     "description": "Plugins für Claude Code und Codex für die Apps von nonnast.dev: MCP-Server plus gemeinsame Skills.",
-    "version": "0.5.0"
+    "version": "0.6.0"
   },
   "plugins": [
     {
       "name": "nonnast-dev",
       "source": "./plugins/nonnast-dev",
-      "description": "Alle Apps von nonnast.dev mit einer Installation: Culinari, TaskFlow, Instaslides, Hippocampus, Design2Production, Coach Desk und Ankercode samt MCP-Servern und Skills.",
-      "version": "0.3.0",
+      "description": "Alle Apps von nonnast.dev mit einer Installation: Culinari, TaskFlow, Instaslides, Hippocampus, Design2Production, Coach Desk, Ankercode und ask me samt MCP-Servern und Skills.",
+      "version": "0.4.0",
       "category": "productivity",
       "keywords": [
         "bundle",
@@ -25,7 +25,8 @@
         "hippocampus",
         "design2production",
         "coach-desk",
-        "ankercode"
+        "ankercode",
+        "ask-me"
       ],
       "homepage": "https://nonnast.dev"
     },
@@ -142,6 +143,22 @@
         "research"
       ],
       "homepage": "https://ankercode-production-57fe80de.up.railway.app"
+    },
+    {
+      "name": "ask-me",
+      "source": "./plugins/ask-me",
+      "description": "ask me – Rückfragen als ruhiges Formular direkt im Chat: eine Frage je Seite mit Grund, Auswahl, Regler für Spannen, eigene Antworten und Übersicht vor dem Absenden. Kostenlos, ohne Konto und ohne Anmeldung; der Server speichert nichts.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": [
+        "fragebogen",
+        "rueckfragen",
+        "formular",
+        "wizard",
+        "questionnaire",
+        "elicitation"
+      ],
+      "homepage": "https://ask.nonnast.dev"
     }
   ]
 }

@@ -11,6 +11,7 @@ Sammel-Plugin: Eine Installation holt alle Plugins dieses Marketplace als Abhän
 | [`design2production`](../design2production) | Design2Production – digitales Atelier für Schnittmuster |
 | [`coach-desk`](../coach-desk) | Coach Desk – Trainingsplaner für Trainer im Leistungs- und Vereinssport |
 | [`ankercode`](../ankercode) | Ankercode – deduktives Codieren qualitativer Interviews |
+| [`ask-me`](../ask-me) | ask me – Rückfragen als Formular im Chat |
 
 ## Installation (Claude Code)
 
@@ -19,6 +20,6 @@ Sammel-Plugin: Eine Installation holt alle Plugins dieses Marketplace als Abhän
 /plugin install nonnast-dev@nonnast-dev
 ```
 
-Danach `/mcp` öffnen und bei jedem Server einmal „Authenticate“ wählen: `culinari`, `taskflow`, `instaslides`, `hippocampus`, `hippocampus-write`, `d2p`, `coach-desk` und `ankercode`.
+Danach `/mcp` öffnen und bei jedem Server einmal „Authenticate“ wählen: `culinari`, `taskflow`, `instaslides`, `hippocampus`, `hippocampus-write`, `d2p`, `coach-desk` und `ankercode`. `ask-me` braucht keine Anmeldung.
 
 Wer nur einzelne Apps will, installiert die Plugins einzeln (siehe Haupt-README). Das Sammel-Plugin selbst enthält keine eigenen Skills oder Server.

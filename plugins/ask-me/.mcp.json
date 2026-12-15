@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ask-me": {
+      "type": "http",
+      "url": "https://ask.nonnast.dev/mcp"
+    }
+  }
+}
