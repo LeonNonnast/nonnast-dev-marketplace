@@ -1,7 +1,7 @@
 {
   "name": "taskflow",
-  "description": "TaskFlow – Aufgabenverwaltung im Browser und direkt im Chat. Verbindet den TaskFlow-MCP-Server (OAuth mit Microsoft- oder Google-Konto) und bringt Skills mit: Einrichtung, Aufgaben aus Mails/Meetings erfassen, Tages- und Wochenüberblick, Projekte mit Unteraufgaben planen, Routinen und Fehlerhilfe.",
-  "version": "0.1.1",
+  "description": "TaskFlow – Aufgaben und Projekte direkt im Chat erfassen, planen, ändern und in den Papierkorb verschieben; sendet, veröffentlicht und zahlt nichts und ändert keine Freigaben.",
+  "version": "0.1.2",
   "author": {
     "name": "Leon Nonnast",
     "url": "https://nonnast.dev"

@@ -50,8 +50,8 @@
     {
       "name": "taskflow",
       "source": "./plugins/taskflow",
-      "description": "TaskFlow – Aufgabenverwaltung im Browser und direkt im Chat: Aufgaben aus Mails und Meetings erfassen, Tages- und Wochenüberblick, Projekte mit Unteraufgaben planen, Routinen.",
-      "version": "0.1.1",
+      "description": "TaskFlow – Aufgaben und Projekte direkt im Chat erfassen, planen, ändern und in den Papierkorb verschieben.",
+      "version": "0.1.2",
       "category": "productivity",
       "keywords": [
         "aufgaben",
