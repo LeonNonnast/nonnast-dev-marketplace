@@ -91,7 +91,7 @@ Gemeinsame `.mcp.json` im Plugin-Root, ohne Geheimnisse:
   "mcpServers": {
     "culinari": {
       "type": "http",
-      "url": "https://culinari.nonnast.dev/mcp"
+      "url": "https://culinari.pro/mcp"
     }
   }
 }

@@ -1,12 +1,12 @@
 {
   "name": "culinari",
-  "description": "Culinari – Kochassistent mit KI-Koch-Familie: Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte (BLS 4.0) und Schritt-für-Schritt-Kochen. Verbindet den Culinari-MCP-Server (OAuth, Anmeldung per E-Mail-Link) und bringt Skills für die typischen Abläufe mit.",
-  "version": "0.1.2",
+  "description": "Culinari – Kochassistent mit KI-Koch-Familie: Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte (BLS 4.0) und Schritt-für-Schritt-Kochen. Die Tools lesen, legen an, ändern und löschen Daten im Culinari-Konto (Rezepte, Plan, Köche, Vorlieben, auf Wunsch das Konto) und können eigene Köche veröffentlichen; Abo-Abschluss und -Wechsel laufen nur über einen Stripe-Link, den die Person selbst bestätigt.",
+  "version": "0.1.3",
   "author": {
     "name": "Leon Nonnast",
     "url": "https://nonnast.dev"
   },
-  "homepage": "https://culinari.nonnast.dev",
+  "homepage": "https://culinari.pro",
   "repository": "https://github.com/LeonNonnast/nonnast-dev-marketplace",
   "license": "MIT",
   "keywords": [
@@ -24,15 +24,15 @@
   "interface": {
     "displayName": "Culinari",
     "shortDescription": "Kochen mit deiner KI-Familie",
-    "longDescription": "Culinari – Kochassistent mit KI-Koch-Familie: Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte (BLS 4.0) und Schritt-für-Schritt-Kochen. Verbindet den Culinari-MCP-Server (OAuth, Anmeldung per E-Mail-Link) und bringt Skills für die typischen Abläufe mit.",
+    "longDescription": "Culinari – Kochassistent mit KI-Koch-Familie: Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte (BLS 4.0) und Schritt-für-Schritt-Kochen. Die Tools lesen, legen an, ändern und löschen Daten im Culinari-Konto (Rezepte, Plan, Köche, Vorlieben, auf Wunsch das Konto) und können eigene Köche veröffentlichen; Abo-Abschluss und -Wechsel laufen nur über einen Stripe-Link, den die Person selbst bestätigt.",
     "developerName": "Leon Nonnast",
     "category": "Other",
     "capabilities": [
       "Read",
       "Write"
     ],
-    "websiteURL": "https://culinari.nonnast.dev",
-    "privacyPolicyURL": "https://culinari.nonnast.dev/legal",
+    "websiteURL": "https://culinari.pro",
+    "privacyPolicyURL": "https://culinari.pro/legal",
     "logo": "./.claude-plugin/icon.png",
     "composerIcon": "./.claude-plugin/icon.png",
     "defaultPrompt": [

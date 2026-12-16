@@ -2,7 +2,7 @@
   "mcpServers": {
     "culinari": {
       "type": "http",
-      "url": "https://culinari.nonnast.dev/mcp"
+      "url": "https://culinari.pro/mcp"
     }
   }
 }
