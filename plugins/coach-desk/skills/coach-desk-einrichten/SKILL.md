@@ -7,14 +7,14 @@ description: Richtet Coach Desk (Trainingsplaner für Trainer im Leistungs- und 
 
 Coach Desk (in der App „Trainingsplaner“) ist das Trainingsgedächtnis eines Teams: Technikkatalog, Trainingsgruppen, Einheiten mit Agenda, Saisonplanung mit Zielen und Fortschritt je Athlet. Trainer arbeiten in der Web-App, der Assistent liest und plant über den MCP-Server mit. Die App selbst ruft keine KI auf.
 
-Web-App: https://coach-desk-production-7c4fb993.up.railway.app · MCP: `https://coach-desk-production-7c4fb993.up.railway.app/mcp`
+Web-App: https://coach-desk.app · MCP: `https://coach-desk.app/mcp`
 
 ## 1. Verbindung prüfen
 
 - `list_teams` aufrufen. Kommen Teams zurück, ist die Verbindung da – weiter mit Schritt 3.
 - **Codex (CLI, App, IDE):** Das Plugin bringt den Server `coach-desk` mit. Nach der Installation eine neue Sitzung öffnen. Fehlt die Anmeldung, `codex mcp login coach-desk` ausführen und im Browser anmelden; danach eine neue Sitzung starten. Keinen zusätzlichen Server mit `codex mcp add` anlegen.
 - **Claude Code:** `/mcp` öffnen, `coach-desk` wählen → „Authenticate“. Im Browser die E-Mail-Adresse eingeben, den Link aus der Mail im **selben Browser** öffnen und bei „Zugriff erlauben?“ auf **Erlauben** tippen.
-- **claude.ai / Claude Desktop:** „Customize“ → „Connectors“ → „+ Add“ → „Add custom connector“, URL `https://coach-desk-production-7c4fb993.up.railway.app/mcp`, Anmeldung (OAuth) stehen lassen, „Connect“.
+- **claude.ai / Claude Desktop:** „Customize“ → „Connectors“ → „+ Add“ → „Add custom connector“, URL `https://coach-desk.app/mcp`, Anmeldung (OAuth) stehen lassen, „Connect“.
 - Doppelte Tools: einen älteren, von Hand angelegten Eintrag entfernen (`claude mcp remove <name>` bzw. `codex mcp list` prüfen) – nur nach Zustimmung.
 
 ## 2. Noch kein Team?

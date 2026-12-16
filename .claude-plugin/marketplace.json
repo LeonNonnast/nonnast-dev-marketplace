@@ -114,7 +114,7 @@
       "name": "coach-desk",
       "source": "./plugins/coach-desk",
       "description": "Coach Desk (Trainingsplaner) – Trainingsgedächtnis für Trainer im Leistungs- und Vereinssport: Einheiten aus Teamkontext und Technikkatalog planen, Techniken erfassen, Saisonziele, Anwesenheit und Fortschritt je Athlet. Gehosteter MCP-Server, Anmeldung per E-Mail-Link.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "productivity",
       "keywords": [
         "training",
@@ -125,7 +125,7 @@
         "trainingsplan",
         "coaching"
       ],
-      "homepage": "https://coach-desk-production-7c4fb993.up.railway.app"
+      "homepage": "https://coach-desk.app"
     },
     {
       "name": "ankercode",
