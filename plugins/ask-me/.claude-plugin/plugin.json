@@ -1,7 +1,7 @@
 {
   "name": "ask-me",
-  "description": "ask me – Rückfragen als ruhiges Formular direkt im Chat: eine Frage je Seite mit dem Grund dafür, Auswahl, Mehrfachauswahl, Regler für Spannen, eigene Antworten und eine Übersicht vor dem Absenden. Die Antworten kommen als deine Nachricht zurück. Kostenlos, ohne Konto und ohne Anmeldung; der Server speichert nichts.",
-  "version": "0.1.1",
+  "description": "ask me – Rückfragen als ruhiges Formular direkt im Chat: eine Frage je Seite mit dem Grund dafür, Auswahl, Mehrfachauswahl, Regler für Spannen, eigene Antworten und eine Übersicht vor dem Absenden. Die Antworten kommen als deine Nachricht zurück. Kostenlos, ohne Konto und ohne Anmeldung; der Server speichert nichts und sieht die Antworten nie.",
+  "version": "0.1.2",
   "author": {
     "name": "Leon Nonnast",
     "url": "https://nonnast.dev"

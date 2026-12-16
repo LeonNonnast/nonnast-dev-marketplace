@@ -11,7 +11,7 @@ Plugins für Claude Code und Codex für die Apps von [nonnast.dev](https://nonna
 | [`design2production`](plugins/design2production) | [Design2Production](https://d2p.nonnast.dev) – digitales Atelier für Schnittmuster | Vorlage aussuchen, Größe wählen, mit Reglern anpassen, auf A4/A3 drucken; Körpermaße bleiben in der App |
 | [`coach-desk`](plugins/coach-desk) | [Coach Desk](https://coach-desk.app) – Trainingsplaner für Trainer im Leistungs- und Vereinssport | Einheiten aus Teamkontext und Technikkatalog planen, Techniken erfassen, Saisonziele, Anwesenheit und Fortschritt je Athlet |
 | [`ankercode`](plugins/ankercode) | [Ankercode](https://ankercode-production-57fe80de.up.railway.app) – deduktives Codieren qualitativer Interviews | Codebuch importieren, begründete Codiervorschläge, Prüfung im Navigator, Übereinstimmung (Kappa); im Abo mit Zugangscode |
-| [`ask-me`](plugins/ask-me) | [ask me](https://ask.nonnast.dev) – Rückfragen als Formular im Chat | Fragen mit Grund, Auswahl und Reglern statt Fließtext; Antworten kommen als deine Nachricht zurück; kostenlos, ohne Konto, nichts gespeichert |
+| [`ask-me`](plugins/ask-me) | [ask me](https://ask.nonnast.dev) – Rückfragen als Formular im Chat | Fragen mit Grund, Auswahl und Reglern statt Fließtext; Antworten kommen als deine Nachricht zurück; kostenlos, ohne Konto, keine Inhalte gespeichert, Antworten nie beim Server |
 | [`nonnast-dev`](plugins/nonnast-dev) | alle Apps | Claude-Code-Sammel-Plugin: installiert alle Plugins auf einmal |
 
 ## Codex (CLI, App, IDE)

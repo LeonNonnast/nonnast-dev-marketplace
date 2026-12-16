@@ -26,7 +26,7 @@ Der Aufbau des Fragebogens steht im Werkzeug `ask_schema` (Quelle: `leno.ask/1`)
 
 ## Kein Formular sichtbar
 
-Sagt die Person, dass kein Formular erscheint (z. B. in Claude Code), `ask` erneut mit `delivery: "link"` aufrufen und den Link **vollständig und unverändert** weitergeben. Die Person beantwortet die Fragen im Browser und fügt einen Antwortblock in den Chat ein; diesen mit `ask_check_answers` gegen denselben Fragebogen prüfen.
+Sagt die Person, dass kein Formular erscheint (z. B. in Claude Code), `ask` erneut mit `delivery: "link"` aufrufen und den Link **vollständig und unverändert** weitergeben. Die Person beantwortet die Fragen im Browser und fügt einen Antwortblock in den Chat ein. Die Seite hat ihn schon geprüft und beschriftet; nur die Prüfsumme in seiner Kopfzeile mit der aus dem `ask`-Ergebnis vergleichen. Antworten nie an ask me zurückschicken.
 
 ## Grenzen
 
