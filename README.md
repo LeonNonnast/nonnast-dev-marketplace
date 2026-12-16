@@ -9,7 +9,7 @@ Plugins für Claude Code und Codex für die Apps von [nonnast.dev](https://nonna
 | [`instaslides`](plugins/instaslides) | [Instaslides](https://instaslides.io) – animierte HTML-Präsentationen aus YAML | Folien schreiben, prüfen, Vorschau direkt im Chat, Export als eine HTML-Datei |
 | [`hippocampus`](plugins/hippocampus) | [Hippocampus](https://hippocampus.nonnast.dev) – Langzeitgedächtnis für KI-Assistenten | Entscheidungen (ADRs), Lösungen und Projektwissen merken und wiederfinden |
 | [`design2production`](plugins/design2production) | [Design2Production](https://d2p.nonnast.dev) – digitales Atelier für Schnittmuster | Vorlage aussuchen, Größe wählen, mit Reglern anpassen, auf A4/A3 drucken; Körpermaße bleiben in der App |
-| [`coach-desk`](plugins/coach-desk) | [Coach Desk](https://coach-desk-production-7c4fb993.up.railway.app) – Trainingsplaner für Trainer im Leistungs- und Vereinssport | Einheiten aus Teamkontext und Technikkatalog planen, Techniken erfassen, Saisonziele, Anwesenheit und Fortschritt je Athlet |
+| [`coach-desk`](plugins/coach-desk) | [Coach Desk](https://coach-desk.app) – Trainingsplaner für Trainer im Leistungs- und Vereinssport | Einheiten aus Teamkontext und Technikkatalog planen, Techniken erfassen, Saisonziele, Anwesenheit und Fortschritt je Athlet |
 | [`ankercode`](plugins/ankercode) | [Ankercode](https://ankercode-production-57fe80de.up.railway.app) – deduktives Codieren qualitativer Interviews | Codebuch importieren, begründete Codiervorschläge, Prüfung im Navigator, Übereinstimmung (Kappa); im Abo mit Zugangscode |
 | [`ask-me`](plugins/ask-me) | [ask me](https://ask.nonnast.dev) – Rückfragen als Formular im Chat | Fragen mit Grund, Auswahl und Reglern statt Fließtext; Antworten kommen als deine Nachricht zurück; kostenlos, ohne Konto, nichts gespeichert |
 | [`nonnast-dev`](plugins/nonnast-dev) | alle Apps | Claude-Code-Sammel-Plugin: installiert alle Plugins auf einmal |
@@ -117,7 +117,7 @@ Plugins gibt es dort nicht direkt; du kombinierst Connector und Skills:
    - Instaslides: `https://www.instaslides.io/mcp` (Präsentationen erscheinen direkt im Chat)
    - Hippocampus: `https://hippocampus.nonnast.dev/mcp` (Suchen) und `https://hippocampus.nonnast.dev/ingest/mcp` (Merken), zwei Connectors
    - Design2Production: `https://d2p.nonnast.dev/mcp` (Zugang derzeit mit Einladung)
-   - Coach Desk: `https://coach-desk-production-7c4fb993.up.railway.app/mcp`
+   - Coach Desk: `https://coach-desk.app/mcp`
    - Ankercode: `https://ankercode-production-57fe80de.up.railway.app/mcp` (Anmeldung mit dem Zugangscode aus der [Registrierung](https://ankercode-production-57fe80de.up.railway.app/registrieren); Navigator direkt im Chat)
    - ask me: `https://ask.nonnast.dev/mcp` (ohne Konto; Rückfragen erscheinen als Formular im Chat)
 

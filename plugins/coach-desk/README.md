@@ -1,6 +1,6 @@
 # Coach-Desk-Plugin
 
-[Coach Desk](https://coach-desk-production-7c4fb993.up.railway.app) (in der App „Trainingsplaner“) ist das Trainingsgedächtnis eines Teams für Trainer im Leistungs- und Vereinssport: Technikkatalog mit eigenen Merkmalen, Trainingsgruppen, Einheiten mit Agenda, Saison- und Quartalsplanung mit messbaren Zielen und Fortschritt je Athlet. Dieses Plugin bindet den gehosteten MCP-Server ein und bringt Skills mit, damit der Assistent mit dem echten Wissen des Teams plant statt generisch. Die App selbst ruft keine KI auf.
+[Coach Desk](https://coach-desk.app) (in der App „Trainingsplaner“) ist das Trainingsgedächtnis eines Teams für Trainer im Leistungs- und Vereinssport: Technikkatalog mit eigenen Merkmalen, Trainingsgruppen, Einheiten mit Agenda, Saison- und Quartalsplanung mit messbaren Zielen und Fortschritt je Athlet. Dieses Plugin bindet den gehosteten MCP-Server ein und bringt Skills mit, damit der Assistent mit dem echten Wissen des Teams plant statt generisch. Die App selbst ruft keine KI auf.
 
 Preis: 10 € pro Team und Monat, unabhängig von der Zahl der Trainer; Gutscheincodes im Checkout.
 
@@ -17,14 +17,14 @@ Danach `/mcp` öffnen, `coach-desk` wählen und „Authenticate“. Im Browser d
 
 ### Claude (claude.ai, Desktop)
 
-Connector: „Customize“ → „Connectors“ → „+ Add“ → „Add custom connector“, URL `https://coach-desk-production-7c4fb993.up.railway.app/mcp`, „Connect“. Skills als ZIP hochladen (siehe Haupt-README).
+Connector: „Customize“ → „Connectors“ → „+ Add“ → „Add custom connector“, URL `https://coach-desk.app/mcp`, „Connect“. Skills als ZIP hochladen (siehe Haupt-README).
 
 ## MCP-Server
 
 | | |
 |---|---|
 | Name | `coach-desk` |
-| URL | `https://coach-desk-production-7c4fb993.up.railway.app/mcp` |
+| URL | `https://coach-desk.app/mcp` |
 | Transport | Streamable HTTP |
 | Anmeldung | OAuth 2.1 über den Magic-Link-Login der App |
 | Prompts | `einheit_planen`, `makroplan` |
