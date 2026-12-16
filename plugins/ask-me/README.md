@@ -2,7 +2,7 @@
 
 [ask me](https://ask.nonnast.dev) macht aus den Rückfragen deines KI-Assistenten ein kurzes, ruhiges Formular – direkt im Chat. Eine Frage je Seite, jede mit dem Grund, warum sie zählt; Auswahl antippen, Spannen mit dem Regler wählen, alles noch einmal prüfen, absenden. Die Antworten landen als deine Nachricht im Chat, und dein Assistent arbeitet mit dem, was du wirklich willst.
 
-Kostenlos, kein Konto, keine Anmeldung, nichts wird gespeichert. Der Quellcode ist offen: [LeonNonnast/ask_me](https://github.com/LeonNonnast/ask_me).
+Kostenlos, kein Konto, keine Anmeldung, keine Inhalte gespeichert. Antworten erreichen den Server nie; die Fragen sieht er kurz zur Prüfung. Der Quellcode ist offen: [LeonNonnast/ask_me](https://github.com/LeonNonnast/ask_me).
 
 ## Installation
 
@@ -35,9 +35,9 @@ Danach eine neue Sitzung öffnen. `codex mcp login` ist nicht nötig.
 | URL | `https://ask.nonnast.dev/mcp` |
 | Transport | Streamable HTTP, zustandslos |
 | Anmeldung | keine |
-| Werkzeuge | `ask` (Formular zeigen), `ask_schema` (Aufbau `leno.ask/1`), `ask_check` (Fragebogen prüfen), `ask_check_answers` (eingefügte Antworten prüfen) |
+| Werkzeuge | `ask` (Formular zeigen), `ask_schema` (Aufbau `leno.ask/1`), `ask_check` (Fragebogen prüfen); keines nimmt Antworten an |
 | Oberfläche | MCP App `ui://ask-me/wizard.html`; ohne App-Unterstützung ein Link für den Browser |
-| Daten | Antworten gehen vom Formular direkt in den Chat und erreichen den Server nie; keine Datenbank, keine Konten, keine Inhalte in Logs. Details: [Vertrauen und Sicherheit](https://ask.nonnast.dev/vertrauen) |
+| Daten | Antworten gehen vom Formular direkt in den Chat und erreichen den Server nie; die Fragen sieht er im Klartext zur Prüfung (kein Zero Knowledge, wer das braucht, betreibt ask me selbst); keine Datenbank, keine Konten, keine Inhalte in Logs. Details: [Vertrauen und Sicherheit](https://ask.nonnast.dev/vertrauen) |
 
 ## Skills
 
