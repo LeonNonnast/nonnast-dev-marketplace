@@ -1,6 +1,6 @@
 # Culinari-Plugin
 
-[Culinari](https://culinari.nonnast.dev) ist ein deutschsprachiger Kochassistent mit einer **Koch-Familie** aus KI-Köchen (Omas und Profiköche). Dieses Plugin verbindet den Culinari-MCP-Server und bringt Skills für die typischen Abläufe mit.
+[Culinari](https://culinari.pro) ist ein deutschsprachiger Kochassistent mit einer **Koch-Familie** aus KI-Köchen (Omas und Profiköche). Dieses Plugin verbindet den Culinari-MCP-Server und bringt Skills für die typischen Abläufe mit.
 
 ## Installation
 
@@ -24,16 +24,29 @@ Das Codex-Manifest unter `.codex-plugin/plugin.json` bindet dieselben acht Skill
 und die gemeinsame `.mcp.json` ein. Die Installation erfolgt lokal; eine öffentliche
 OpenAI-Store-Einreichung ist damit nicht verbunden.
 
-In claude.ai: Custom Connector mit `https://culinari.nonnast.dev/mcp` anlegen und die Skills als ZIP hochladen (siehe Haupt-README).
+In claude.ai: Custom Connector mit `https://culinari.pro/mcp` anlegen und die Skills als ZIP hochladen (siehe Haupt-README).
 
 ## MCP-Server
 
 | | |
 |---|---|
-| URL | `https://culinari.nonnast.dev/mcp` |
+| URL | `https://culinari.pro/mcp` |
 | Transport | Streamable HTTP |
 | Anmeldung | OAuth 2.1 mit dynamischer Client-Registrierung (Magic Link per E-Mail) |
-| Einrichtung für Assistenten | https://culinari.nonnast.dev/start |
+| Anleitung | https://culinari.pro/docs |
+
+## Was die Tools des Servers tun können
+
+Alle Tools wirken nur auf das eigene Culinari-Konto der angemeldeten Person.
+
+- **Lesen:** Rezepte, Wochenplan, Kochsessions, Köche und Galerie, Vorlieben, Nährwerte (BLS 4.0), Abo-Status, gespeicherte persönliche Daten.
+- **Anlegen und ändern:** Rezepte (auch Import von einer Webseite), Einträge im Wochenplan, Kochsessions, Vorlieben, Koch-Familie, eigene Köche und Wissens-Ressourcen, Bewertungen.
+- **Löschen:** Rezepte, eigene Köche, Wissens-Ressourcen, Köche aus der Familie und auf ausdrücklichen Wunsch (mit Bestätigung) das ganze Konto.
+- **Veröffentlichen und Sichtbarkeit ändern:** eigene Köche öffentlich schalten oder zur Aufnahme in die öffentliche Galerie einreichen (Premium).
+- **Bezahlen:** keine Zahlung über die Tools. Abo-Abschluss und Abo-Wechsel liefern nur einen Link zu Stripe; dort bestätigt die Person selbst. Die Kündigung läuft über das Stripe-Kundenportal.
+- **Senden:** keine Nachrichten an Dritte. Culinari verschickt nur eigene E-Mails an die Person (Anmeldelink, Bestätigung der Kontolöschung).
+
+Persona-Texte, die andere Nutzer für ihre Köche geschrieben haben, gibt der Server nicht an Claude weiter, nur deren Beschreibung.
 
 ## Skills
 

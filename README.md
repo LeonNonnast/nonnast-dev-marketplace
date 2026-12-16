@@ -4,7 +4,7 @@ Plugins für Claude Code und Codex für die Apps von [nonnast.dev](https://nonna
 
 | Plugin | App | Was es kann |
 |---|---|---|
-| [`culinari`](plugins/culinari) | [Culinari](https://culinari.nonnast.dev) – Kochassistent mit KI-Koch-Familie | Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte, Schritt-für-Schritt-Kochen |
+| [`culinari`](plugins/culinari) | [Culinari](https://culinari.pro) – Kochassistent mit KI-Koch-Familie | Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte, Schritt-für-Schritt-Kochen |
 | [`taskflow`](plugins/taskflow) | [TaskFlow](https://www.task-flow.ai) – Aufgabenverwaltung | Aufgaben aus Mails/Meetings erfassen, Tages- und Wochenüberblick, Projekte planen, Routinen |
 | [`instaslides`](plugins/instaslides) | [Instaslides](https://instaslides.io) – animierte HTML-Präsentationen aus YAML | Folien schreiben, prüfen, Vorschau direkt im Chat, Export als eine HTML-Datei |
 | [`hippocampus`](plugins/hippocampus) | [Hippocampus](https://hippocampus.nonnast.dev) – Langzeitgedächtnis für KI-Assistenten | Entscheidungen (ADRs), Lösungen und Projektwissen merken und wiederfinden |

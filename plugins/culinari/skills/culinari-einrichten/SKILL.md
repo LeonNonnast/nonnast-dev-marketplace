@@ -5,14 +5,14 @@ description: Richtet Culinari ein und führt durch den Einstieg – Verbindung p
 
 # Culinari einrichten
 
-Culinari ist ein Kochassistent mit einer **Koch-Familie** aus KI-Köchen (Omas und Profiköche). Rezepte, Wochenplan und Kochsessions liegen im Culinari-Konto der Person. Web-App: https://culinari.nonnast.dev
+Culinari ist ein Kochassistent mit einer **Koch-Familie** aus KI-Köchen (Omas und Profiköche). Rezepte, Wochenplan und Kochsessions liegen im Culinari-Konto der Person. Web-App: https://culinari.pro
 
 ## 1. Verbindung prüfen
 
 - Sind Tools wie `culinari_get_my_family` da und liefern sie Daten, bist du verbunden – weiter mit Schritt 2.
 - **Codex (CLI, App, IDE):** Das Plugin bringt die Server bereits mit. Nach der Installation eine neue Sitzung öffnen. Fehlt die Anmeldung, `codex mcp login culinari` ausführen und im Browser anmelden; danach eine neue Sitzung starten. Keinen zusätzlichen Server mit `codex mcp add` anlegen. Bei doppelten Tools zuerst mit `codex mcp list` prüfen, ob daneben ein manueller Eintrag existiert; nur diesen nach Zustimmung entfernen.
 - **Claude Code:** Das Plugin bringt den Server `culinari` mit. Fehlt die Anmeldung, bitte die Person, `/mcp` zu öffnen, `culinari` zu wählen und sich im Browser anzumelden (E-Mail eingeben, Link aus der Mail öffnen, „Anmeldung bestätigen“). Das Konto entsteht dabei automatisch, der Einstieg ist kostenlos.
-- **claude.ai / Claude Desktop:** Unter „Customize“ → „Connectors“ → „Add custom connector“ die URL `https://culinari.nonnast.dev/mcp` eintragen, Anmeldung (OAuth) stehen lassen, dann „Connect“.
+- **claude.ai / Claude Desktop:** Unter „Customize“ → „Connectors“ → „Add custom connector“ die URL `https://culinari.pro/mcp` eintragen, Anmeldung (OAuth) stehen lassen, dann „Connect“.
 - Hängt die Anmeldung: Den Magic Link im **selben Browser** öffnen, in dem die Anmeldung gestartet wurde. Mehr in Skill `culinari-fehler`.
 
 ## 2. Stand ansehen
@@ -48,7 +48,7 @@ Körperdaten und Gesundheitsziele nicht in Culinari speichern.
 
 ## 6. Abschluss
 
-`culinari_load_family()` laden und ab jetzt als Familienmitglied antworten („Name: …“). Dann `culinari_help` aufrufen und drei, vier Beispielsätze in Alltagssprache zeigen, z. B. „Plan mir die Woche“, „Was kann ich mit Zucchini kochen?“, „Speicher Omas Apfelkuchen“.
+Fragen, ob die Person mit ihrer Koch-Familie chatten möchte. Bei Ja `culinari_load_family()` laden und als Familienmitglied antworten („Name: …“). Fragt sie, was Culinari kann, `culinari_help` aufrufen und drei, vier Beispielsätze in Alltagssprache zeigen, z. B. „Plan mir die Woche“, „Was kann ich mit Zucchini kochen?“, „Speicher Omas Apfelkuchen“.
 
 ## Regeln
 
