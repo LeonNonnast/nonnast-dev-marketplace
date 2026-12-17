@@ -1,7 +1,7 @@
 {
   "name": "culinari",
-  "description": "Cooking assistant with an AI chef family: save and import recipes, plan meals, shopping lists, leftovers, nutrition facts and step-by-step cooking. The server's tools read, create, change and delete data in your own Culinari account (recipes, meal plan, chefs, preferences and, on request with confirmation, the account itself) and can publish your own chefs to the public gallery. No tool pays or changes a plan: subscribing returns a Stripe link you confirm yourself. No tool sends messages to anyone.",
-  "version": "0.1.4",
+  "description": "Cook with your own AI chef family: save and import recipes, plan your week, get shopping lists and nutrition facts, and cook step by step.",
+  "version": "0.1.5",
   "author": {
     "name": "Leon Nonnast",
     "url": "https://nonnast.dev"
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Culinari",
     "shortDescription": "Kochen mit deiner KI-Familie",
-    "longDescription": "Cooking assistant with an AI chef family: save and import recipes, plan meals, shopping lists, leftovers, nutrition facts and step-by-step cooking. The server's tools read, create, change and delete data in your own Culinari account (recipes, meal plan, chefs, preferences and, on request with confirmation, the account itself) and can publish your own chefs to the public gallery. No tool pays or changes a plan: subscribing returns a Stripe link you confirm yourself. No tool sends messages to anyone.",
+    "longDescription": "Cook with your own AI chef family: save and import recipes, plan your week, get shopping lists and nutrition facts, and cook step by step.",
     "developerName": "Leon Nonnast",
     "category": "Other",
     "capabilities": [
