@@ -1,5 +1,26 @@
 # Culinari-Plugin
 
+## What this plugin does (English)
+
+Culinari is a cooking assistant with an AI chef family. Save recipes or import them from a web page, plan your week, turn the plan into a shopping list, find dishes for leftovers, calculate nutrition facts (BLS 4.0) and cook step by step. The plugin connects the Culinari MCP server (`https://culinari.pro/mcp`, OAuth sign-in) and adds skills for these tasks. Free plan: cook with one Oma of your choice; paid plans add more chefs.
+
+### What the server's tools can do
+
+All tools act only on the signed-in person's own Culinari account.
+
+- **Read:** recipes, meal plan, cooking sessions, chefs, preferences, nutrition facts, subscription status, stored personal data.
+- **Create and change:** recipes (including import from a URL the person gives), meal plan entries, cooking sessions, preferences, the chef family, custom chefs and knowledge resources, chef ratings.
+- **Delete:** recipes, custom chefs, knowledge resources, chefs in the family, and on explicit request after a confirmation step the whole account (`culinari_konto_loeschen`, alias `delete_my_account`).
+- **Publish and change access:** make an own chef public or submit it to the public gallery (`culinari_toggle_chef_visibility`, `culinari_publish_chef_to_family`, Premium). Nothing else is shared with other users.
+- **Pay:** no tool pays or changes a plan. `culinari_subscribe_to_tier`, `culinari_change_subscription` and `culinari_manage_subscription` only return a Stripe link; the person confirms there. Cancelling happens in the Stripe customer portal.
+- **Send:** no tool sends messages to anyone. Culinari only emails the account owner (sign-in link, confirmation of account deletion).
+
+Persona texts that other users wrote for their chefs are never passed to Claude, only their description.
+
+Docs: https://culinari.pro/docs · Privacy: https://culinari.pro/legal
+
+## Deutsch
+
 [Culinari](https://culinari.pro) ist ein deutschsprachiger Kochassistent mit einer **Koch-Familie** aus KI-Köchen (Omas und Profiköche). Dieses Plugin verbindet den Culinari-MCP-Server und bringt Skills für die typischen Abläufe mit.
 
 ## Installation
