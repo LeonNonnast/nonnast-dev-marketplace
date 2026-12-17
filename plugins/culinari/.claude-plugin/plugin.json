@@ -1,7 +1,7 @@
 {
   "name": "culinari",
-  "description": "Culinari – Kochassistent mit KI-Koch-Familie: Rezepte sammeln und importieren, Wochenplan, Einkaufsliste, Resteküche, Nährwerte (BLS 4.0) und Schritt-für-Schritt-Kochen. Die Tools lesen, legen an, ändern und löschen Daten im Culinari-Konto (Rezepte, Plan, Köche, Vorlieben, auf Wunsch das Konto) und können eigene Köche veröffentlichen; Abo-Abschluss und -Wechsel laufen nur über einen Stripe-Link, den die Person selbst bestätigt.",
-  "version": "0.1.3",
+  "description": "Cooking assistant with an AI chef family: save and import recipes, plan meals, shopping lists, leftovers, nutrition facts and step-by-step cooking. The server's tools read, create, change and delete data in your own Culinari account (recipes, meal plan, chefs, preferences and, on request with confirmation, the account itself) and can publish your own chefs to the public gallery. No tool pays or changes a plan: subscribing returns a Stripe link you confirm yourself. No tool sends messages to anyone.",
+  "version": "0.1.4",
   "author": {
     "name": "Leon Nonnast",
     "url": "https://nonnast.dev"
