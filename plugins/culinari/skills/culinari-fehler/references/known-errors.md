@@ -20,7 +20,13 @@
 | `Dieses Rezept konnte gerade nicht geprüft und daher nicht gespeichert werden. …` | Prüfdienst kurz nicht erreichbar | In ein paar Minuten erneut versuchen. |
 | `Das konnte ich nicht speichern. Dieser Text sieht nicht wie normale Koch- oder Ernährungsvorlieben aus.` | Vorlieben-Text abgelehnt | Nur Koch-/Ernährungsangaben speichern. |
 | `Deine Vorlieben konnten gerade nicht geprüft und daher nicht gespeichert werden.` | Prüfdienst kurz nicht erreichbar | Später erneut versuchen. |
-| `❌ Berechtigung fehlt: Chef-Limit erreicht oder Plan-Einschränkung.` / `… Upgrade deine Lizenz …` | Familienplätze im Tarif voll | Einen Koch deaktivieren/entfernen oder Tarif in der Web-App ändern – nicht selbst ein Abo abschließen. |
+| `❌ Berechtigung fehlt: Chef-Limit erreicht oder Plan-Einschränkung.` / `… Upgrade deine Lizenz …` | Familienplätze im Tarif voll | Mit Zustimmung `culinari_swap_chef(chef_out, chef_in)` tauschen oder den Tarif in der Web-App ändern – nicht selbst ein Abo abschließen. |
+| `<Koch> führt gerade deine Kochsession (…) und kann deshalb nicht raus.` | Tausch des Kochs der offenen Session | Einen anderen Koch tauschen oder die Session erst beenden. |
+| `Omas tauschst du mit culinari_update_preferred_oma …` / `Deine Oma bleibt immer in der Familie. …` | Oma beim Tausch angegeben | Oma mit `culinari_update_preferred_oma` wechseln. |
+| `❌ Gib eine Dauer an, z. B. minutes=30.` / `❌ Ein Timer läuft höchstens 24 Stunden.` | Timer ohne oder mit zu langer Dauer | `minutes` zwischen 1 Sekunde und 24 Stunden angeben. |
+| `❌ Es laufen schon 20 Timer. Brich zuerst einen ab.` | Zu viele laufende Timer | `culinari_timer_list`, dann `culinari_timer_cancel`. |
+| `❌ Mehrere Timer passen (…). Nimm die timer_id.` | Label beim Abbrechen nicht eindeutig | ID aus `culinari_timer_list` verwenden. |
+| `❌ Diese Kochsession gibt es nicht.` / `❌ Dieses Rezept gibt es nicht.` (Timer) | Falsche oder fremde ID | ID aus der Session oder `culinari_recipe_list` nehmen. |
 | `❌ is_oma_variant ist Admins vorbehalten. …` | Feld bei eigenem Koch gesetzt | `is_oma_variant=false`. |
 | `❌ Ungültiger Status-Filter: '<x>'. Erlaubt: active, paused, completed` | Falscher Filter | Einen der drei Werte nutzen. |
 | `Keine Treffer für '<name>' in der BLS-Datenbank gefunden.` | Zutat unbekannt | Allgemeineren oder englischen Namen versuchen. |
