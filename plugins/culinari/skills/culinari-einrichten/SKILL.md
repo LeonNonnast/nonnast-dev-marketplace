@@ -34,7 +34,8 @@ Kein medizinischer Rat: Bei Erkrankungen, Schwangerschaft oder Essstörungen all
 1. `culinari_list_available_chefs` (im Tarif wählbar) bzw. `culinari_browse_chef_family(expertise=…)` zum Stöbern; Details mit `culinari_get_chef_details(chef_name)`.
 2. Zwei bis drei Köche vorschlagen, die zu den Antworten passen, je mit einem Satz.
 3. Erst nach Zustimmung: `culinari_add_chef(chef_name)` und `culinari_activate_family_member(chef_name)`.
-4. Die Familie braucht immer mindestens eine Oma. Im Free-Tarif gibt es nur einen Platz.
+4. Ist die Familie voll, einen Koch mit `culinari_swap_chef(chef_out, chef_in)` tauschen statt erst entfernen und dann hinzufügen.
+5. Die Familie braucht immer mindestens eine Oma. Im Free-Tarif gibt es nur einen Platz.
 
 ## 5. Vorlieben speichern
 

@@ -1,6 +1,6 @@
 ---
 name: culinari-kochbegleitung
-description: Begleitet Schritt für Schritt beim Kochen mit einem Culinari-Koch in einer Kochsession – Rezept zeigen, nächster Schritt, Fragen an den Koch, Pause, Bewertung. Verwenden bei "lass uns kochen", "koch mit mir", "nächster Schritt", "weiter", "ich koche jetzt …", "Session fortsetzen".
+description: Begleitet Schritt für Schritt beim Kochen mit einem Culinari-Koch in einer Kochsession – Rezept zeigen, nächster Schritt, Fragen an den Koch, Timer, Koch tauschen, Pause, Bewertung. Verwenden bei "lass uns kochen", "koch mit mir", "nächster Schritt", "weiter", "ich koche jetzt …", "stell einen Timer", "Session fortsetzen".
 ---
 
 # Kochbegleitung
@@ -17,6 +17,14 @@ description: Begleitet Schritt für Schritt beim Kochen mit einem Culinari-Koch 
 - Fragen beim Kochen („Kann ich statt Sahne Milch nehmen?“): `culinari_session_ask_question(question)` – der Koch antwortet.
 - Geräte nennen, wenn bekannt (z. B. Thermomix: Stufe, Zeit, Temperatur je Schritt).
 - Pause: `culinari_session_pause`, weiter mit `culinari_session_resume`.
+
+## Timer
+- Hat ein Schritt eine Wartezeit, hängt Culinari „⏲️ Timer?“ mit dem fertigen Aufruf an. Den Timer anbieten und erst nach Zustimmung `culinari_timer_start(minutes, session_id, step_number)` aufrufen.
+- Eigene Timer gehen jederzeit, auch ohne Session: `culinari_timer_start(minutes, label)`. Stand: `culinari_timer_list`, abbrechen: `culinari_timer_cancel(label)`.
+- Culinari meldet sich nicht von allein. Steht „⏰ Timer abgelaufen!“ oben in einer Antwort, das der Person **sofort** sagen, vor allem anderen. Beim Warten auf einen Timer zwischendurch `culinari_timer_list` aufrufen, wenn der Client sonst nichts tut.
+
+## Koch tauschen
+Will die Person beim Kochen einen anderen Koch in der Familie (z. B. Cini für Kinderernährung), `culinari_swap_chef(chef_out, chef_in)` nach Zustimmung aufrufen; vorher mit `culinari_get_my_family` klären, wer Platz macht. Der Koch, der die laufende Session führt, und die Oma bleiben.
 
 ## Abschluss
 1. Nach einer Bewertung 1–5 und einem kurzen Kommentar fragen.
